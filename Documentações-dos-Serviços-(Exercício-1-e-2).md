@@ -41,3 +41,24 @@ Payload:
 ### Listar
 
 **GET {{campanha-host}}/api/v1/campanhas**
+
+# Sócio Torcedor 
+
+## Serviços
+
+### Incluir 
+
+**POST {{socio-torcedor-host}}/api/v1/socios-torcedores
+
+Payload:
+```
+{
+"nome":"Anderson Silva",
+"email":"infoander2@gmail.com",
+"time-coracao": {
+	"id":"597f6269cce6ff5251a9da0f"
+},
+"data-nascimento":"27/11/1987"
+}
+```
+
