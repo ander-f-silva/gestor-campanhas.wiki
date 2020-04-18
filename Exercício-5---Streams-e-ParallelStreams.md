@@ -1,4 +1,4 @@
-Este recurso vem da versão 8 para manipulação das collection. Este nova api trouxe varios operados para mapear, somar, filtra os dados de um array. Nas versões anteriores isso ocorria com fazendo vários loops.
+Este recurso na versão 8 do Java para manipulação das collection. Esta nova api trouxe vários operadores para mapear, somar, filtra os dados de um array. Nas versões anteriores isso ocorria utilizando vários loops.
 
 Para usar este recurso temos duas possibilidades, o uso do stream ou parallelstream.
 
